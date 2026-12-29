@@ -24,6 +24,7 @@ Focused on **AI agent evaluations, observability tooling, kernel-level sandboxes
 
 ### Selected Projects
 
+- **[otel-lint](https://github.com/shloksharmawork/otel-lint)** — Zero-dependency linter that catches real OpenTelemetry Python bugs before they silently drop traces, metrics, or logs
 - **[kavach-grid](https://github.com/shloksharmawork/kavach-grid)** — Air-Gapped Zero-Trust Network Micro-Segmentation & Cryptographic Canary Engine
 - **[pawboost](https://github.com/shloksharmawork/pawboost)** — Digital fundraising system for animal shelters
 

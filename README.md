@@ -24,7 +24,7 @@ Focused on **AI agent evaluations, observability tooling, kernel-level sandboxes
 
 ### Selected Projects
 
-- **[misdecode](https://github.com/shloksharmawork/misdecode)** — Zero-dependency, zero-`unsafe` Rust CLI that finds concrete wrong-value byte witnesses for `postcard` and `bincode` schema changes (exact over integers, bounded over containers)
+- **[misdecode](https://github.com/shloksharmawork/misdecode)** — Zero-dependency, zero-`unsafe` Rust CLI that finds concrete wrong-value byte witnesses for `postcard` and `bincode` schema changes and cross-codec migrations (exact over integers, bounded over containers)
 - **[linebounce](https://github.com/shloksharmawork/linebounce)** — Deterministic C++20 unit tests for cache-line ownership transfers, true/false sharing, and counterfactual layout replay (Clang TSan runtime replacement)
 - **[otel-lint](https://github.com/shloksharmawork/otel-lint)** — Zero-dependency linter that catches real OpenTelemetry Python bugs before they silently drop traces, metrics, or logs
 - **[kavach-grid](https://github.com/shloksharmawork/kavach-grid)** — Air-Gapped Zero-Trust Network Micro-Segmentation & Cryptographic Canary Engine
